@@ -1,0 +1,822 @@
+/* ============================================================ */
+/*                     STYLE GÉNÉRAL                           */
+/* ============================================================ */
+
+body {
+    background-color: #ffffff;
+    color: #1a1714;
+    font-family: 'Times New Roman', serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* ============================================================ */
+/*                       NAVIGATION                            */
+/* ============================================================ */
+
+nav {
+    background-color: #ffffff;
+    padding: 20px 40px;
+    text-align: center;
+    border-bottom: 1px solid #a8c0d6;
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+
+nav a {
+    margin: 0 20px;
+    text-decoration: none;
+    color: #1a1714;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: #5b7fa6;
+}
+
+/* ============================================================ */
+/*                         PAGES                               */
+/* ============================================================ */
+
+.page {
+    padding-top: 80px;
+    min-height: 100vh;
+}
+
+/* ============================================================ */
+/*                      PAGE ACCUEIL                           */
+/* ============================================================ */
+
+.hero {
+    text-align: center;
+    padding: 100px 40px 60px 40px;
+}
+
+.hero h1 {
+    font-size: 80px;
+    font-weight: normal;
+    margin: 0 0 20px 0;
+}
+
+.texte-bleu {
+    color: #5b7fa6;
+    font-style: italic;
+}
+
+.petit-texte {
+    font-size: 12px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #5b7fa6;
+    margin-bottom: 20px;
+}
+
+.sous-titre {
+    font-size: 14px;
+    color: #1a1714;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+}
+
+.boutons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn-bleu {
+    background-color: #5b7fa6;
+    color: white;
+    padding: 14px 35px;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.btn-bleu:hover {
+    background-color: #1a1714;
+}
+
+.btn-contour {
+    background-color: transparent;
+    color: #1a1714;
+    padding: 14px 35px;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    border: 1px solid #1a1714;
+}
+
+.btn-contour:hover {
+    background-color: #1a1714;
+    color: #f5f0e8;
+}
+
+.description-accueil {
+    max-width: 600px;
+    margin: 0 auto 50px auto;
+    text-align: center;
+    font-size: 15px;
+    color: #1a1714;
+    line-height: 1.9;
+    letter-spacing: 1px;
+}
+
+/* ============================================================ */
+/*                  LIGNE TITRE + LIEN                         */
+/* ============================================================ */
+
+.ligne-titre {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-top: 1px solid #a8c0d6;
+    padding-top: 20px;
+    margin: 0 60px 40px 60px;
+}
+
+.ligne-titre h2 {
+    font-size: 28px;
+    font-weight: normal;
+    font-style: italic;
+}
+
+.lien-bleu {
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #5b7fa6;
+    text-decoration: none;
+}
+
+.lien-bleu:hover {
+    color: #1a1714;
+}
+
+/* ============================================================ */
+/*                        GRILLES                              */
+/* ============================================================ */
+
+.grille-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin: 0 60px;
+}
+
+.grille-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin: 0 60px;
+}
+
+/* Titre de région dans destinations */
+.region-titre {
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #5b7fa6;
+    margin: 50px 60px 20px 60px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #a8c0d6;
+}
+
+/* ============================================================ */
+/*                     CARTES DESTINATIONS                     */
+/* ============================================================ */
+
+.carte {
+    cursor: pointer;
+    text-decoration: none;
+    color: #1a1714;
+}
+
+.carte-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 12px;
+    background-color: #a8c0d6;
+}
+
+.carte:hover .carte-image {
+    opacity: 0.85;
+}
+
+.pays {
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #5b7fa6;
+    margin: 0 0 5px 0;
+}
+
+.carte h3 {
+    font-size: 22px;
+    font-weight: normal;
+    margin: 0;
+}
+
+/* ============================================================ */
+/*                     CARTES BONS PLANS                       */
+/* ============================================================ */
+
+.carte-sejour {
+    border: 1px solid #a8c0d6;
+    padding: 30px;
+}
+
+.carte-sejour:hover {
+    border-color: #5b7fa6;
+}
+
+.tag {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #5b7fa6;
+    margin: 0 0 10px 0;
+}
+
+.carte-sejour h3 {
+    font-size: 24px;
+    font-weight: normal;
+    font-style: italic;
+    margin: 0 0 10px 0;
+}
+
+.description {
+    font-size: 13px;
+    color: #1a1714;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.prix-ligne {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #a8c0d6;
+    padding-top: 14px;
+}
+
+.prix {
+    font-size: 22px;
+    font-style: italic;
+}
+
+.nuits {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #1a1714;
+    text-transform: uppercase;
+}
+
+/* ============================================================ */
+/*                  TITRE DE PAGE (pages internes)             */
+/* ============================================================ */
+
+.titre-page {
+    text-align: center;
+    padding: 60px 40px 50px 40px;
+}
+
+.titre-page h1 {
+    font-size: 60px;
+    font-weight: normal;
+    font-style: italic;
+    margin: 10px 0;
+}
+
+.construction {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #1a1714;
+    text-transform: uppercase;
+    margin-top: 10px;
+}
+
+/* ============================================================ */
+/*                         ONGLETS                             */
+/* ============================================================ */
+
+.onglets {
+    display: flex;
+    margin: 0 60px 40px 60px;
+    border-bottom: 1px solid #a8c0d6;
+}
+
+.onglet {
+    padding: 14px 30px;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    cursor: pointer;
+    color: #1a1714;
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    font-family: 'Times New Roman', serif;
+}
+
+.onglet:hover {
+    color: #1a1714;
+}
+
+.onglet.actif {
+    color: #1a1714;
+    border-bottom: 2px solid #1a1714;
+}
+
+/* ============================================================ */
+/*                    CARTES MOIS (Inspiration)                */
+/* ============================================================ */
+
+.carte-mois {
+    border: 1px solid #a8c0d6;
+    padding: 20px;
+    cursor: pointer;
+}
+
+.carte-mois:hover {
+    border-color: #5b7fa6;
+    background-color: white;
+}
+
+.carte-mois h3 {
+    font-size: 22px;
+    font-weight: normal;
+    font-style: italic;
+    margin: 0 0 8px 0;
+}
+
+.carte-mois p {
+    font-size: 12px;
+    color: #1a1714;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ============================================================ */
+/*                  CARTES ENVIES (Inspiration)                */
+/* ============================================================ */
+
+.carte-envie {
+    border: 1px solid #a8c0d6;
+    padding: 35px 25px;
+    text-align: center;
+}
+
+.carte-envie:hover {
+    border-color: #5b7fa6;
+    background-color: white;
+}
+
+.icone {
+    font-size: 35px;
+    margin: 0 0 12px 0;
+}
+
+.carte-envie h3 {
+    font-size: 20px;
+    font-weight: normal;
+    font-style: italic;
+    margin: 0 0 8px 0;
+}
+
+.carte-envie p {
+    font-size: 12px;
+    color: #1a1714;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ============================================================ */
+/*                          FOOTER                             */
+/* ============================================================ */
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #a8c0d6;
+    padding: 30px 60px;
+    margin-top: 80px;
+}
+
+.footer p {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #1a1714;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+/* ============================================================ */
+/*              COULEURS PAR THÈME ET SAISON                   */
+/* ============================================================ */
+
+/* MOIS - couleurs selon saison */
+/* Hiver (jan, fev, dec) - bleu nuit doux */
+#page-mois-janvier,
+#page-mois-fevrier,
+#page-mois-decembre {
+    background-color: #deeaf5;
+}
+
+#page-mois-janvier .titre-page h1,
+#page-mois-fevrier .titre-page h1,
+#page-mois-decembre .titre-page h1 {
+    color: #2a4f7a;
+}
+
+#page-mois-janvier .carte-sejour,
+#page-mois-fevrier .carte-sejour,
+#page-mois-decembre .carte-sejour {
+    border-color: #8ab0cc;
+}
+
+#page-mois-janvier .carte-sejour:hover,
+#page-mois-fevrier .carte-sejour:hover,
+#page-mois-decembre .carte-sejour:hover {
+    border-color: #2a4f7a;
+    background-color: #bcd4e8;
+}
+
+#page-mois-janvier .tag,
+#page-mois-fevrier .tag,
+#page-mois-decembre .tag {
+    color: #2a4f7a;
+}
+
+/* Printemps (mars, avr, mai) - rose pêche doux */
+#page-mois-mars,
+#page-mois-avril,
+#page-mois-mai {
+    background-color: #faeae0;
+}
+
+#page-mois-mars .titre-page h1,
+#page-mois-avril .titre-page h1,
+#page-mois-mai .titre-page h1 {
+    color: #a85a3a;
+}
+
+#page-mois-mars .carte-sejour,
+#page-mois-avril .carte-sejour,
+#page-mois-mai .carte-sejour {
+    border-color: #d0a080;
+}
+
+#page-mois-mars .carte-sejour:hover,
+#page-mois-avril .carte-sejour:hover,
+#page-mois-mai .carte-sejour:hover {
+    border-color: #a85a3a;
+    background-color: #f0d0b8;
+}
+
+#page-mois-mars .tag,
+#page-mois-avril .tag,
+#page-mois-mai .tag {
+    color: #a85a3a;
+}
+
+/* Été (juin, juil, aout) - doré soleil */
+#page-mois-juin,
+#page-mois-juillet,
+#page-mois-aout {
+    background-color: #f5f0d8;
+}
+
+#page-mois-juin .titre-page h1,
+#page-mois-juillet .titre-page h1,
+#page-mois-aout .titre-page h1 {
+    color: #8a6a10;
+}
+
+#page-mois-juin .carte-sejour,
+#page-mois-juillet .carte-sejour,
+#page-mois-aout .carte-sejour {
+    border-color: #c8b070;
+}
+
+#page-mois-juin .carte-sejour:hover,
+#page-mois-juillet .carte-sejour:hover,
+#page-mois-aout .carte-sejour:hover {
+    border-color: #8a6a10;
+    background-color: #ece0b8;
+}
+
+#page-mois-juin .tag,
+#page-mois-juillet .tag,
+#page-mois-aout .tag {
+    color: #8a6a10;
+}
+
+/* Automne (sep, oct, nov) - terracotta doux */
+#page-mois-septembre,
+#page-mois-octobre,
+#page-mois-novembre {
+    background-color: #f0e4d8;
+}
+
+#page-mois-septembre .titre-page h1,
+#page-mois-octobre .titre-page h1,
+#page-mois-novembre .titre-page h1 {
+    color: #804020;
+}
+
+#page-mois-septembre .carte-sejour,
+#page-mois-octobre .carte-sejour,
+#page-mois-novembre .carte-sejour {
+    border-color: #c09070;
+}
+
+#page-mois-septembre .carte-sejour:hover,
+#page-mois-octobre .carte-sejour:hover,
+#page-mois-novembre .carte-sejour:hover {
+    border-color: #804020;
+    background-color: #e8d0c0;
+}
+
+#page-mois-septembre .tag,
+#page-mois-octobre .tag,
+#page-mois-novembre .tag {
+    color: #804020;
+}
+
+/* ENVIES */
+
+/* Plage & Soleil - bleu turquoise */
+#page-envie-plage {
+    background-color: #ffffff;
+}
+
+#page-envie-plage .titre-page h1 {
+    color: #0a6a6a;
+}
+
+#page-envie-plage .carte-sejour {
+    border-color: #70b8b8;
+}
+
+#page-envie-plage .carte-sejour:hover {
+    border-color: #0a6a6a;
+    background-color: #a8dede;
+}
+
+#page-envie-plage .tag {
+    color: #0a6a6a;
+}
+
+/* Aventure & Nature - vert forêt */
+#page-envie-aventure {
+    background-color: #ffffff;
+}
+
+#page-envie-aventure .titre-page h1 {
+    color: #206030;
+}
+
+#page-envie-aventure .carte-sejour {
+    border-color: #78a888;
+}
+
+#page-envie-aventure .carte-sejour:hover {
+    border-color: #206030;
+    background-color: #a8d8b8;
+}
+
+#page-envie-aventure .tag {
+    color: #206030;
+}
+
+/* Culture & Histoire - ocre doré */
+#page-envie-culture {
+    background-color: #ffffff;
+}
+
+#page-envie-culture .titre-page h1 {
+    color: #7a4a00;
+}
+
+#page-envie-culture .carte-sejour {
+    border-color: #c0a060;
+}
+
+#page-envie-culture .carte-sejour:hover {
+    border-color: #7a4a00;
+    background-color: #e8d4b0;
+}
+
+#page-envie-culture .tag {
+    color: #7a4a00;
+}
+
+/* Gastronomie - rouge bordeaux */
+#page-envie-gastro {
+    background-color: #ffffff;
+}
+
+#page-envie-gastro .titre-page h1 {
+    color: #6a0a0a;
+}
+
+#page-envie-gastro .carte-sejour {
+    border-color: #b87878;
+}
+
+#page-envie-gastro .carte-sejour:hover {
+    border-color: #6a0a0a;
+    background-color: #e0b8b8;
+}
+
+#page-envie-gastro .tag {
+    color: #6a0a0a;
+}
+
+/* Détente & Bien-être - lavande douce */
+#page-envie-detente {
+    background-color: #ffffff;
+}
+
+#page-envie-detente .titre-page h1 {
+    color: #4a2a6a;
+}
+
+#page-envie-detente .carte-sejour {
+    border-color: #a888c0;
+}
+
+#page-envie-detente .carte-sejour:hover {
+    border-color: #4a2a6a;
+    background-color: #d0b8e8;
+}
+
+#page-envie-detente .tag {
+    color: #4a2a6a;
+}
+
+/* Vie nocturne - bleu nuit profond */
+#page-envie-nuit {
+    background-color: #ffffff;
+}
+
+#page-envie-nuit .titre-page h1 {
+    color: #0a0a4a;
+}
+
+#page-envie-nuit .carte-sejour {
+    border-color: #7878b8;
+}
+
+#page-envie-nuit .carte-sejour:hover {
+    border-color: #0a0a4a;
+    background-color: #b8b8e8;
+}
+
+#page-envie-nuit .tag {
+    color: #0a0a4a;
+}
+
+/* Texte description moins gris */
+.description {
+    color: #1a1714 !important;
+}
+
+
+/* Bordure gauche colorée par thème */
+#page-mois-janvier .carte-sejour,
+#page-mois-fevrier .carte-sejour,
+#page-mois-decembre .carte-sejour {
+    border-left: 4px solid #2a4f7a;
+}
+
+#page-mois-mars .carte-sejour,
+#page-mois-avril .carte-sejour,
+#page-mois-mai .carte-sejour {
+    border-left: 4px solid #a85a3a;
+}
+
+#page-mois-juin .carte-sejour,
+#page-mois-juillet .carte-sejour,
+#page-mois-aout .carte-sejour {
+    border-left: 4px solid #8a6a10;
+}
+
+#page-mois-septembre .carte-sejour,
+#page-mois-octobre .carte-sejour,
+#page-mois-novembre .carte-sejour {
+    border-left: 4px solid #804020;
+}
+
+#page-envie-plage .carte-sejour {
+    border-left: 4px solid #0a6a6a;
+}
+
+#page-envie-aventure .carte-sejour {
+    border-left: 4px solid #206030;
+}
+
+#page-envie-culture .carte-sejour {
+    border-left: 4px solid #7a4a00;
+}
+
+#page-envie-gastro .carte-sejour {
+    border-left: 4px solid #6a0a0a;
+}
+
+#page-envie-detente .carte-sejour {
+    border-left: 4px solid #4a2a6a;
+}
+
+#page-envie-nuit .carte-sejour {
+    border-left: 4px solid #0a0a4a;
+}
+
+/* ============================================================ */
+/*                         POPUP VILLE                         */
+/* ============================================================ */
+
+.popup-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 200;
+}
+
+.popup-overlay.actif {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.popup {
+    max-width: 480px;
+    width: 90%;
+    position: relative;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    background-color: #1a1714;
+    min-height: 280px;
+    display: flex;
+    align-items: flex-end;
+}
+
+.popup-contenu {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.3) 60%, transparent 100%);
+    padding: 40px 30px 30px 30px;
+    width: 100%;
+}
+
+.popup-pays {
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #a8c0d6;
+    margin: 0 0 8px 0;
+}
+
+.popup h3 {
+    font-size: 36px;
+    font-weight: normal;
+    font-style: italic;
+    margin: 0 0 12px 0;
+    color: #ffffff;
+}
+
+.popup p {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.7;
+    margin: 0;
+}
+
+.popup-fermer {
+    position: absolute;
+    top: 14px;
+    right: 18px;
+    font-size: 20px;
+    cursor: pointer;
+    color: rgba(255, 255, 255, 0.8);
+    background: none;
+    border: none;
+    font-family: serif;
+    z-index: 10;
+}
+
+.popup-fermer:hover {
+    color: #ffffff;
+}

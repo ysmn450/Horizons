@@ -1,0 +1,2079 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Horizons — Découvrez le Monde</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <!-- ============================================================ -->
+    <!--                        NAVIGATION                           -->
+    <!-- ============================================================ -->
+    <nav>
+        <a href="#" onclick="showPage('home')">Horizons</a>
+        <a href="#" onclick="showPage('destinations')">Destinations</a>
+        <a href="#" onclick="showPage('inspiration')">Inspiration</a>
+        <a href="#" onclick="showPage('bonsplans')">Bons Plans</a>
+        <a href="#" onclick="showPage('contact')">Contact</a>
+    </nav>
+
+    <!-- ============================================================ -->
+    <!--                      PAGE ACCUEIL                           -->
+    <!-- ============================================================ -->
+    <div id="page-home" class="page">
+        <div class="hero">
+            <p class="petit-texte">Bienvenue chez Horizons</p>
+            <h1>Le monde <span class="texte-bleu">vous attend</span></h1>
+            <p class="sous-titre">Découvrez des destinations d'exception, soigneusement sélectionnées</p>
+            <div class="boutons">
+                <a href="#" onclick="showPage('destinations')" class="btn-bleu">Explorer</a>
+                <a href="#" onclick="showPage('inspiration')" class="btn-contour">S'inspirer</a>
+            </div>
+        </div>
+        <div class="description-accueil">
+            <p>Trouvez la destination qui vous correspond : plages de rêve, aventures en pleine nature, villes
+                historiques, gastronomie locale ou moments de détente. Chaque lieu est présenté de manière concise et
+                inspirante pour vous donner toutes les clés de votre prochain voyage.</p>
+            <br><br>
+            <a href="#" onclick="showPage('destinations')" class="btn-bleu">Voir nos destinations</a>
+        </div>
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                    PAGE DESTINATIONS                        -->
+    <!-- ============================================================ -->
+    <div id="page-destinations" class="page">
+
+        <div class="titre-page">
+            <p class="petit-texte">Explorer le monde</p>
+            <h1>Nos Destinations</h1>
+            <p class="sous-titre">Des lieux soigneusement sélectionnés pour des voyages inoubliables</p>
+        </div>
+
+        <!-- EUROPE -->
+        <div class="region-titre">Europe</div>
+        <div class="grille-4">
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Paris" data-pays="France"
+                data-desc="Une destination iconique entre culture, romantisme et musées incontournables."><img
+                    src="images/paris.jpg" alt="Paris" class="carte-image">
+                <p class="pays">France</p>
+                <h3>Paris</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Lyon" data-pays="France"
+                data-desc="La capitale gastronomique de la France, entre bouchons et architecture Renaissance."><img
+                    src="images/lyon.jpg" alt="Lyon" class="carte-image">
+                <p class="pays">France</p>
+                <h3>Lyon</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Nice" data-pays="France"
+                data-desc="Perle de la Côte d'Azur, entre mer azur, promenade mythique et douceur de vivre."><img
+                    src="images/nice.jpg" alt="Nice" class="carte-image">
+                <p class="pays">France</p>
+                <h3>Nice</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Rome" data-pays="Italie"
+                data-desc="La Ville Éternelle, un musée à ciel ouvert entre ruines antiques et dolce vita."><img
+                    src="images/rome.jpg" alt="Rome" class="carte-image">
+                <p class="pays">Italie</p>
+                <h3>Rome</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Venise" data-pays="Italie"
+                data-desc="Une ville unique au monde, suspendue sur l'eau entre canaux et palais baroque."><img
+                    src="images/venise.jpg" alt="Venise" class="carte-image">
+                <p class="pays">Italie</p>
+                <h3>Venise</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Milan" data-pays="Italie"
+                data-desc="La capitale mondiale de la mode entre design, gastronomie et art contemporain."><img
+                    src="images/milan.jpg" alt="Milan" class="carte-image">
+                <p class="pays">Italie</p>
+                <h3>Milan</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Madrid" data-pays="Espagne"
+                data-desc="Une capitale vivante entre musées d'exception, tapas et ambiance locale."><img
+                    src="images/madrid.jpg" alt="Madrid" class="carte-image">
+                <p class="pays">Espagne</p>
+                <h3>Madrid</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Barcelone" data-pays="Espagne"
+                data-desc="Un mélange parfait entre plage, architecture Gaudí et vie nocturne animée."><img
+                    src="images/barcelone.jpg" alt="Barcelone" class="carte-image">
+                <p class="pays">Espagne</p>
+                <h3>Barcelone</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Ibiza" data-pays="Espagne"
+                data-desc="Une île festive célèbre pour ses plages paradisiaques et ses soirées légendaires."><img
+                    src="images/ibiza.jpg" alt="Ibiza" class="carte-image">
+                <p class="pays">Espagne</p>
+                <h3>Ibiza</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Athènes" data-pays="Grèce"
+                data-desc="Le berceau de la civilisation, entre Parthénon, tavernes et vie urbaine moderne."><img
+                    src="images/athenes.jpg" alt="Athènes" class="carte-image">
+                <p class="pays">Grèce</p>
+                <h3>Athènes</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Santorin" data-pays="Grèce"
+                data-desc="Maisons blanches et dômes bleus face à la caldeira, couchers de soleil inoubliables."><img
+                    src="images/santorin.jpg" alt="Santorin" class="carte-image">
+                <p class="pays">Grèce</p>
+                <h3>Santorin</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Mykonos" data-pays="Grèce"
+                data-desc="Une île chic entre plages dorées, moulins à vent et ambiance festive."><img
+                    src="images/mykonos.jpg" alt="Mykonos" class="carte-image">
+                <p class="pays">Grèce</p>
+                <h3>Mykonos</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Lisbonne" data-pays="Portugal"
+                data-desc="Une ville ensoleillée au charme authentique, entre fado, pasteis et tramways."><img
+                    src="images/lisbonne.jpg" alt="Lisbonne" class="carte-image">
+                <p class="pays">Portugal</p>
+                <h3>Lisbonne</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Porto" data-pays="Portugal"
+                data-desc="Une destination pleine de caractère entre vin de Porto, azulejos et fleuve Douro."><img
+                    src="images/porto.jpg" alt="Porto" class="carte-image">
+                <p class="pays">Portugal</p>
+                <h3>Porto</h3>
+            </div>
+        </div>
+
+        <!-- ASIE -->
+        <div class="region-titre">Asie</div>
+        <div class="grille-4">
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Tokyo" data-pays="Japon"
+                data-desc="Une métropole fascinante entre tradition millénaire, modernité et gastronomie unique."><img
+                    src="images/tokyo.jpg" alt="Tokyo" class="carte-image">
+                <p class="pays">Japon</p>
+                <h3>Tokyo</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Kyoto" data-pays="Japon"
+                data-desc="L'âme du Japon traditionnel entre temples zen, geishas et jardins impériaux."><img
+                    src="images/kyoto.jpg" alt="Kyoto" class="carte-image">
+                <p class="pays">Japon</p>
+                <h3>Kyoto</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Osaka" data-pays="Japon"
+                data-desc="La ville la plus gourmande du Japon, réputée pour sa street food et son énergie."><img
+                    src="images/osaka.jpg" alt="Osaka" class="carte-image">
+                <p class="pays">Japon</p>
+                <h3>Osaka</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Bangkok" data-pays="Thaïlande"
+                data-desc="Une ville vibrante entre temples dorés, street food épicée et ambiance tropicale."><img
+                    src="images/bangkok.jpg" alt="Bangkok" class="carte-image">
+                <p class="pays">Thaïlande</p>
+                <h3>Bangkok</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Phuket" data-pays="Thaïlande"
+                data-desc="Des plages paradisiaques, des baies secrètes et une eau cristalline incomparable."><img
+                    src="images/phuket.jpg" alt="Phuket" class="carte-image">
+                <p class="pays">Thaïlande</p>
+                <h3>Phuket</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Ubud" data-pays="Bali"
+                data-desc="Le coeur culturel de Bali entre rizières en terrasses, temples et ambiance zen."><img
+                    src="images/ubud.jpg" alt="Ubud" class="carte-image">
+                <p class="pays">Bali</p>
+                <h3>Ubud</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Seminyak" data-pays="Bali"
+                data-desc="La côte branchée de Bali entre plages tendance, restaurants et couchers de soleil."><img
+                    src="images/seminyak.jpg" alt="Seminyak" class="carte-image">
+                <p class="pays">Bali</p>
+                <h3>Seminyak</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Hanoï" data-pays="Vietnam"
+                data-desc="Une capitale authentique entre vieux quartier colonial, lacs et cuisine locale."><img
+                    src="images/hanoi.jpg" alt="Hanoï" class="carte-image">
+                <p class="pays">Vietnam</p>
+                <h3>Hanoï</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Hội An" data-pays="Vietnam"
+                data-desc="Une ville pleine de charme entre lanternes colorées et ruelles historiques préservées."><img
+                    src="images/hoian.jpg" alt="Hội An" class="carte-image">
+                <p class="pays">Vietnam</p>
+                <h3>Hội An</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Ha Long" data-pays="Vietnam"
+                data-desc="Un paysage spectaculaire de baie et de falaises karstiques à découvrir en croisière."><img
+                    src="images/halong.jpg" alt="Ha Long" class="carte-image">
+                <p class="pays">Vietnam</p>
+                <h3>Ha Long</h3>
+            </div>
+        </div>
+
+        <!-- AMÉRIQUE DU NORD -->
+        <div class="region-titre">Amérique du Nord</div>
+        <div class="grille-4">
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="New York" data-pays="États-Unis"
+                data-desc="La ville qui ne dort jamais entre gratte-ciels mythiques, culture et énergie unique."><img
+                    src="images/newyork.jpg" alt="New York" class="carte-image">
+                <p class="pays">États-Unis</p>
+                <h3>New York</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Miami" data-pays="États-Unis"
+                data-desc="Une ambiance tropicale entre plages Art Déco, vie nocturne et culture latine."><img
+                    src="images/miami.jpg" alt="Miami" class="carte-image">
+                <p class="pays">États-Unis</p>
+                <h3>Miami</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Las Vegas" data-pays="États-Unis"
+                data-desc="Une destination hors norme entre casinos étincelants, spectacles et fête non-stop."><img
+                    src="images/lasvegas.jpg" alt="Las Vegas" class="carte-image">
+                <p class="pays">États-Unis</p>
+                <h3>Las Vegas</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Montréal" data-pays="Canada"
+                data-desc="Une ville dynamique entre festivals, culture française et ambiance nord-américaine."><img
+                    src="images/montreal.jpg" alt="Montréal" class="carte-image">
+                <p class="pays">Canada</p>
+                <h3>Montréal</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Vancouver" data-pays="Canada"
+                data-desc="Une destination parfaite entre montagnes enneigées, océan et nature sauvage."><img
+                    src="images/vancouver.jpg" alt="Vancouver" class="carte-image">
+                <p class="pays">Canada</p>
+                <h3>Vancouver</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Cancún" data-pays="Mexique"
+                data-desc="Des plages de rêve, des lagons turquoise et des sites mayas à portée de main."><img
+                    src="images/cancun.jpg" alt="Cancún" class="carte-image">
+                <p class="pays">Mexique</p>
+                <h3>Cancún</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Tulum" data-pays="Mexique"
+                data-desc="Une destination tendance entre ruines mayas face à la mer et ambiance bohème."><img
+                    src="images/tulum.jpg" alt="Tulum" class="carte-image">
+                <p class="pays">Mexique</p>
+                <h3>Tulum</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="La Havane" data-pays="Cuba"
+                data-desc="Une immersion unique entre voitures américaines vintage, musique et culture colorée."><img
+                    src="images/lahavane.jpg" alt="La Havane" class="carte-image">
+                <p class="pays">Cuba</p>
+                <h3>La Havane</h3>
+            </div>
+        </div>
+
+        <!-- AMÉRIQUE DU SUD -->
+        <div class="region-titre">Amérique du Sud</div>
+        <div class="grille-4">
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Rio de Janeiro" data-pays="Brésil"
+                data-desc="Une destination festive entre plages mythiques, Christ Rédempteur et carnaval."><img
+                    src="images/riodejaneiro.jpg" alt="Rio de Janeiro" class="carte-image">
+                <p class="pays">Brésil</p>
+                <h3>Rio de Janeiro</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Machu Picchu" data-pays="Pérou"
+                data-desc="La cité inca perchée dans les nuages, l'un des sites les plus mystérieux du monde."><img
+                    src="images/machupicchu.jpg" alt="Machu Picchu" class="carte-image">
+                <p class="pays">Pérou</p>
+                <h3>Machu Picchu</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Cusco" data-pays="Pérou"
+                data-desc="L'ancienne capitale inca entre architecture coloniale et portes d'entrée vers la jungle.">
+                <img src="images/cusco.jpg" alt="Cusco" class="carte-image">
+                <p class="pays">Pérou</p>
+                <h3>Cusco</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Medellín" data-pays="Colombie"
+                data-desc="Une ville moderne et créative au climat agréable, symbole de renaissance urbaine."><img
+                    src="images/medellin.jpg" alt="Medellín" class="carte-image">
+                <p class="pays">Colombie</p>
+                <h3>Medellín</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Carthagène" data-pays="Colombie"
+                data-desc="Une ville coloniale colorée entre vieilles murailles, plages et culture caribéenne."><img
+                    src="images/carthagene.jpg" alt="Carthagène" class="carte-image">
+                <p class="pays">Colombie</p>
+                <h3>Carthagène</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Buenos Aires" data-pays="Argentine"
+                data-desc="La Paris de l'Amérique du Sud entre tango, gastronomie et architecture européenne."><img
+                    src="images/buenosaires.jpg" alt="Buenos Aires" class="carte-image">
+                <p class="pays">Argentine</p>
+                <h3>Buenos Aires</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Patagonie" data-pays="Argentine"
+                data-desc="Des paysages grandioses entre glaciers, lacs cristallins et pics vertigineux."><img
+                    src="images/patagonie.jpg" alt="Patagonie" class="carte-image">
+                <p class="pays">Argentine</p>
+                <h3>Patagonie</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Santiago" data-pays="Chili"
+                data-desc="Une ville moderne entre vignobles, Andes enneigées et gastronomie raffinée."><img
+                    src="images/santiago.jpg" alt="Santiago" class="carte-image">
+                <p class="pays">Chili</p>
+                <h3>Santiago</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Île de Pâques" data-pays="Chili"
+                data-desc="Une île mystérieuse et isolée célèbre pour ses Moaïs face à l'océan Pacifique."><img
+                    src="images/iledepaques.jpg" alt="Île de Pâques" class="carte-image">
+                <p class="pays">Chili</p>
+                <h3>Île de Pâques</h3>
+            </div>
+        </div>
+
+        <!-- AFRIQUE -->
+        <div class="region-titre">Afrique</div>
+        <div class="grille-4">
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Alger" data-pays="Algérie"
+                data-desc="La capitale méditerranéenne entre Casbah millénaire, mer bleue et architecture blanche."><img
+                    src="images/alger.jpg" alt="Alger" class="carte-image">
+                <p class="pays">Algérie</p>
+                <h3>Alger</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Ghardaïa" data-pays="Algérie"
+                data-desc="Une ville saharienne unique, joyau du Mzab entre architecture traditionnelle et désert."><img
+                    src="images/ghardaia.jpg" alt="Ghardaïa" class="carte-image">
+                <p class="pays">Algérie</p>
+                <h3>Ghardaïa</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Marrakech" data-pays="Maroc"
+                data-desc="Une immersion dépaysante entre souks colorés, riads et saveurs de la cuisine berbère."><img
+                    src="images/marrakech.jpg" alt="Marrakech" class="carte-image">
+                <p class="pays">Maroc</p>
+                <h3>Marrakech</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Chefchaouen" data-pays="Maroc"
+                data-desc="La ville bleue du Maroc, entre ruelles peintes et montagnes du Rif."><img
+                    src="images/chefchaouen.jpg" alt="Chefchaouen" class="carte-image">
+                <p class="pays">Maroc</p>
+                <h3>Chefchaouen</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Le Caire" data-pays="Égypte"
+                data-desc="Une ville fascinante aux portes des pyramides de Gizeh et de l'histoire antique."><img
+                    src="images/lecaire.jpg" alt="Le Caire" class="carte-image">
+                <p class="pays">Égypte</p>
+                <h3>Le Caire</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Louxor" data-pays="Égypte"
+                data-desc="Un véritable musée à ciel ouvert au cœur de l'Égypte des pharaons."><img
+                    src="images/louxor.jpg" alt="Louxor" class="carte-image">
+                <p class="pays">Égypte</p>
+                <h3>Louxor</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Zanzibar" data-pays="Tanzanie"
+                data-desc="Une île exotique entre sable blanc, eau turquoise et parfums d'épices."><img
+                    src="images/zanzibar.jpg" alt="Zanzibar" class="carte-image">
+                <p class="pays">Tanzanie</p>
+                <h3>Zanzibar</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Serengeti" data-pays="Tanzanie"
+                data-desc="La savane africaine mythique, théâtre de la grande migration des gnous."><img
+                    src="images/serengeti.jpg" alt="Serengeti" class="carte-image">
+                <p class="pays">Tanzanie</p>
+                <h3>Serengeti</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Le Cap" data-pays="Afrique du Sud"
+                data-desc="Une ville spectaculaire entre Table Mountain, vignobles et plages sauvages."><img
+                    src="images/lecap.jpg" alt="Le Cap" class="carte-image">
+                <p class="pays">Afrique du Sud</p>
+                <h3>Le Cap</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Allée des Baobabs" data-pays="Madagascar"
+                data-desc="Une route mythique bordée de baobabs géants, spectacle unique au coucher du soleil."><img
+                    src="images/alleedesbaobabs.jpg" alt="Allée des Baobabs" class="carte-image">
+                <p class="pays">Madagascar</p>
+                <h3>Allée des Baobabs</h3>
+            </div>
+        </div>
+
+        <!-- MOYEN-ORIENT -->
+        <div class="region-titre">Moyen-Orient</div>
+        <div class="grille-4">
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Dubaï" data-pays="Émirats"
+                data-desc="Une ville spectaculaire entre gratte-ciels futuristes, désert et luxe absolu."><img
+                    src="images/dubai.jpg" alt="Dubaï" class="carte-image">
+                <p class="pays">Émirats</p>
+                <h3>Dubaï</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Abu Dhabi" data-pays="Émirats"
+                data-desc="Une capitale élégante entre Grande Mosquée, îles artificielles et calme."><img
+                    src="images/abudhabi.jpg" alt="Abu Dhabi" class="carte-image">
+                <p class="pays">Émirats</p>
+                <h3>Abu Dhabi</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Pétra" data-pays="Jordanie"
+                data-desc="La cité rose taillée dans la roche, l'un des sites archéologiques les plus impressionnants.">
+                <img src="images/petra.jpg" alt="Pétra" class="carte-image">
+                <p class="pays">Jordanie</p>
+                <h3>Pétra</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Mascate" data-pays="Oman"
+                data-desc="Une destination authentique entre souks, palais sultaniaux, mer et montagnes."><img
+                    src="images/mascate.jpg" alt="Mascate" class="carte-image">
+                <p class="pays">Oman</p>
+                <h3>Mascate</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Salalah" data-pays="Oman"
+                data-desc="Un havre de paix tropical entre palmeraies verdoyantes et plages désertes."><img
+                    src="images/salalah.jpg" alt="Salalah" class="carte-image">
+                <p class="pays">Oman</p>
+                <h3>Salalah</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Doha" data-pays="Qatar"
+                data-desc="Une ville ultramoderne entre musées de classe mondiale et tradition arabe."><img
+                    src="images/doha.jpg" alt="Doha" class="carte-image">
+                <p class="pays">Qatar</p>
+                <h3>Doha</h3>
+            </div>
+        </div>
+
+        <!-- CARAÏBES -->
+        <div class="region-titre">Caraïbes</div>
+        <div class="grille-4">
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Fort-de-France" data-pays="Martinique"
+                data-desc="La capitale créole entre marché coloré, rhum agricole et culture antillaise."><img
+                    src="images/fortdefrance.jpg" alt="Fort-de-France" class="carte-image">
+                <p class="pays">Martinique</p>
+                <h3>Fort-de-France</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Punta Cana" data-pays="Rép. Dominicaine"
+                data-desc="Des plages de sable blanc et des eaux turquoise idéales pour un séjour tout inclus."><img
+                    src="images/puntacana.jpg" alt="Punta Cana" class="carte-image">
+                <p class="pays">Rép. Dominicaine</p>
+                <h3>Punta Cana</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Samana" data-pays="Rép. Dominicaine"
+                data-desc="Une péninsule sauvage entre plages préservées, cascades et baleines à bosse."><img
+                    src="images/samana.jpg" alt="Samana" class="carte-image">
+                <p class="pays">Rép. Dominicaine</p>
+                <h3>Samana</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Montego Bay" data-pays="Jamaïque"
+                data-desc="Un mélange parfait de plages dorées, musique reggae et culture jamaïcaine."><img
+                    src="images/montegobay.jpg" alt="Montego Bay" class="carte-image">
+                <p class="pays">Jamaïque</p>
+                <h3>Montego Bay</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Negril" data-pays="Jamaïque"
+                data-desc="Une destination paisible célèbre pour ses couchers de soleil et ses eaux calmes."><img
+                    src="images/negril.jpg" alt="Negril" class="carte-image">
+                <p class="pays">Jamaïque</p>
+                <h3>Negril</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Nassau" data-pays="Bahamas"
+                data-desc="Un cadre idyllique entre eaux cristallines, architecture coloniale et luxe tropical."><img
+                    src="images/nassau.jpg" alt="Nassau" class="carte-image">
+                <p class="pays">Bahamas</p>
+                <h3>Nassau</h3>
+            </div>
+            <div class="carte" onclick="ouvrirPopup(this)" data-ville="Exuma" data-pays="Bahamas"
+                data-desc="Des îles aux eaux turquoise spectaculaires et bancs de sable dignes d'une carte postale.">
+                <img src="images/exuma.jpg" alt="Exuma" class="carte-image">
+                <p class="pays">Bahamas</p>
+                <h3>Exuma</h3>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                      PAGE BONS PLANS                        -->
+    <!-- ============================================================ -->
+    <div id="page-bonsplans" class="page">
+
+        <div class="titre-page">
+            <p class="petit-texte">Vol + Hôtel depuis Paris</p>
+            <h1>Bons Plans d'une Semaine</h1>
+            <p class="sous-titre">Fourchettes de prix pour 7 nuits, vol + hôtel inclus</p>
+        </div>
+
+        <!-- EUROPE -->
+        <div class="region-titre">Europe</div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Paris, Lyon, Nice</h3>
+                <p class="tag">France</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">300€ – 700€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Rome, Venise, Milan</h3>
+                <p class="tag">Italie</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">350€ – 800€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Madrid, Barcelone, Ibiza</h3>
+                <p class="tag">Espagne</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">350€ – 900€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Athènes, Santorin, Mykonos</h3>
+                <p class="tag">Grèce</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">400€ – 1000€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Lisbonne, Porto</h3>
+                <p class="tag">Portugal</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">300€ – 700€</span></div>
+            </div>
+        </div>
+
+        <!-- ASIE -->
+        <div class="region-titre">Asie</div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Tokyo, Kyoto, Osaka</h3>
+                <p class="tag">Japon</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">900€ – 1800€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Bangkok, Phuket</h3>
+                <p class="tag">Thaïlande</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">700€ – 1400€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Ubud, Seminyak</h3>
+                <p class="tag">Bali</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">800€ – 1500€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Hanoï, Hội An, Ha Long</h3>
+                <p class="tag">Vietnam</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">700€ – 1300€</span></div>
+            </div>
+        </div>
+
+        <!-- AMÉRIQUE DU NORD -->
+        <div class="region-titre">Amérique du Nord</div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>New York, Miami, Las Vegas</h3>
+                <p class="tag">États-Unis</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">800€ – 1800€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Montréal, Vancouver</h3>
+                <p class="tag">Canada</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">700€ – 1500€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Cancún, Tulum</h3>
+                <p class="tag">Mexique</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">700€ – 1400€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>La Havane</h3>
+                <p class="tag">Cuba</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">600€ – 1200€</span></div>
+            </div>
+        </div>
+
+        <!-- AMÉRIQUE DU SUD -->
+        <div class="region-titre">Amérique du Sud</div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Rio de Janeiro</h3>
+                <p class="tag">Brésil</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">800€ – 1600€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Machu Picchu, Cusco</h3>
+                <p class="tag">Pérou</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">900€ – 1800€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Medellín, Carthagène</h3>
+                <p class="tag">Colombie</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">700€ – 1400€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Buenos Aires, Patagonie</h3>
+                <p class="tag">Argentine</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">900€ – 1800€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Santiago, Île de Pâques</h3>
+                <p class="tag">Chili</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">900€ – 2000€</span></div>
+            </div>
+        </div>
+
+        <!-- AFRIQUE -->
+        <div class="region-titre">Afrique</div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Alger, Ghardaïa</h3>
+                <p class="tag">Algérie</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">300€ – 700€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Marrakech, Chefchaouen</h3>
+                <p class="tag">Maroc</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">350€ – 800€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Le Caire, Louxor</h3>
+                <p class="tag">Égypte</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">400€ – 900€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Zanzibar, Serengeti</h3>
+                <p class="tag">Tanzanie</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">900€ – 2000€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Le Cap</h3>
+                <p class="tag">Afrique du Sud</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">900€ – 1800€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Allée des Baobabs</h3>
+                <p class="tag">Madagascar</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">1000€ – 2200€</span></div>
+            </div>
+        </div>
+
+        <!-- MOYEN-ORIENT -->
+        <div class="region-titre">Moyen-Orient</div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Dubaï, Abu Dhabi</h3>
+                <p class="tag">Émirats</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">600€ – 1400€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Pétra</h3>
+                <p class="tag">Jordanie</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">700€ – 1400€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Mascate, Salalah</h3>
+                <p class="tag">Oman</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">600€ – 1300€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Doha</h3>
+                <p class="tag">Qatar</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">600€ – 1200€</span></div>
+            </div>
+        </div>
+
+        <!-- CARAÏBES -->
+        <div class="region-titre">Caraïbes</div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Fort-de-France</h3>
+                <p class="tag">Martinique</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">500€ – 1000€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Punta Cana, Samana</h3>
+                <p class="tag">Rép. Dominicaine</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">600€ – 1200€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Montego Bay, Negril</h3>
+                <p class="tag">Jamaïque</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">700€ – 1400€</span></div>
+            </div>
+            <div class="carte-sejour">
+                <h3>Nassau, Exuma</h3>
+                <p class="tag">Bahamas</p>
+                <p class="description">Vol + hôtel 7 nuits</p>
+                <div class="prix-ligne"><span class="prix">800€ – 1600€</span></div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                     PAGE INSPIRATION                        -->
+    <!-- ============================================================ -->
+    <div id="page-inspiration" class="page">
+
+        <div class="titre-page">
+            <p class="petit-texte">Trouvez votre prochain voyage</p>
+            <h1>Inspiration</h1>
+            <p class="sous-titre">Laissez-vous guider par la saison ou vos envies du moment</p>
+        </div>
+
+        <div class="onglets">
+            <button class="onglet actif" onclick="showTab('mois', this)">Par mois</button>
+            <button class="onglet" onclick="showTab('envies', this)">Par envies</button>
+        </div>
+
+        <!-- Contenu onglet PAR MOIS -->
+        <div id="tab-mois" class="contenu-onglet">
+            <div class="grille-4">
+                <div class="carte-mois" onclick="showPage('mois-janvier')">
+                    <h3>❄️ Janvier</h3>
+                    <p>Bangkok, Phuket, Zanzibar, La Havane, Nassau, Samana, Exuma, Le Cap...</p>
+                </div>
+                <div class="carte-mois" onclick="showPage('mois-fevrier')">
+                    <h3>❄️ Février</h3>
+                    <p>Rio de Janeiro, Montego Bay, Negril</p>
+                </div>
+                <div class="carte-mois" onclick="showPage('mois-mars')">
+                    <h3>🌸 Mars</h3>
+                    <p>Dubaï, Abu Dhabi, Mascate, Doha</p>
+                </div>
+                <div class="carte-mois" onclick="showPage('mois-avril')">
+                    <h3>🌸 Avril</h3>
+                    <p>Tokyo, Kyoto, Osaka, Hanoï, Ha Long, Hội An</p>
+                </div>
+                <div class="carte-mois" onclick="showPage('mois-mai')">
+                    <h3>🌸 Mai</h3>
+                    <p>Lisbonne, Porto, Madrid, Barcelone, Rome</p>
+                </div>
+                <div class="carte-mois" onclick="showPage('mois-juin')">
+                    <h3>☀️ Juin</h3>
+                    <p>Paris, Lyon, Venise, Milan, Athènes</p>
+                </div>
+                <div class="carte-mois" onclick="showPage('mois-juillet')">
+                    <h3>☀️ Juillet</h3>
+                    <p>Nice, Ibiza, Mykonos, Santorin</p>
+                </div>
+                <div class="carte-mois" onclick="showPage('mois-aout')">
+                    <h3>☀️ Août</h3>
+                    <p>Montréal, Vancouver, Medellín, Carthagène</p>
+                </div>
+                <div class="carte-mois" onclick="showPage('mois-septembre')">
+                    <h3>🍂 Septembre</h3>
+                    <p>New York, Las Vegas, Miami, Marrakech, Chefchaouen, Alger</p>
+                </div>
+                <div class="carte-mois" onclick="showPage('mois-octobre')">
+                    <h3>🍂 Octobre</h3>
+                    <p>Pétra, Le Caire, Louxor, Ghardaïa, Allée des Baobabs</p>
+                </div>
+                <div class="carte-mois" onclick="showPage('mois-novembre')">
+                    <h3>🍂 Novembre</h3>
+                    <p>Buenos Aires, Patagonie, Santiago, Cusco, Île de Pâques</p>
+                </div>
+                <div class="carte-mois" onclick="showPage('mois-decembre')">
+                    <h3>❄️ Décembre</h3>
+                    <p>Tulum, Cancún, Fort-de-France, Sainte-Anne, Pointe-à-Pitre</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contenu onglet PAR ENVIES -->
+        <div id="tab-envies" class="contenu-onglet" style="display:none;">
+            <div class="grille-3">
+                <div class="carte-envie" onclick="showPage('envie-plage')" style="cursor:pointer;">
+                    <p class="icone">🏖️</p>
+                    <h3>Plage & Soleil</h3>
+                </div>
+                <div class="carte-envie" onclick="showPage('envie-aventure')" style="cursor:pointer;">
+                    <p class="icone">🏔️</p>
+                    <h3>Aventure & Nature</h3>
+                </div>
+                <div class="carte-envie" onclick="showPage('envie-culture')" style="cursor:pointer;">
+                    <p class="icone">🏛️</p>
+                    <h3>Culture & Histoire</h3>
+                </div>
+                <div class="carte-envie" onclick="showPage('envie-gastro')" style="cursor:pointer;">
+                    <p class="icone">🍜</p>
+                    <h3>Gastronomie</h3>
+                </div>
+                <div class="carte-envie" onclick="showPage('envie-detente')" style="cursor:pointer;">
+                    <p class="icone">💆</p>
+                    <h3>Détente & Bien-être</h3>
+                </div>
+                <div class="carte-envie" onclick="showPage('envie-nuit')" style="cursor:pointer;">
+                    <p class="icone">🌃</p>
+                    <h3>Vie nocturne</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                    PAGE JANVIER                             -->
+    <!-- ============================================================ -->
+    <div id="page-mois-janvier" class="page">
+        <div class="titre-page">
+            <p class="petit-texte">Où partir en</p>
+            <h1>❄️ Janvier</h1>
+            <span class="btn-contour" onclick="showPage('inspiration')"
+                style="cursor:pointer; display:inline-block; margin-top:20px;">← Retour</span>
+        </div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Bangkok</h3>
+                <p class="tag">Thaïlande</p>
+                <p class="description">Une ville vibrante entre temples, street food et ambiance tropicale animée.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Phuket</h3>
+                <p class="tag">Thaïlande</p>
+                <p class="description">Une destination idéale pour profiter de plages paradisiaques et du soleil en
+                    hiver.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Zanzibar</h3>
+                <p class="tag">Tanzanie</p>
+                <p class="description">Une île exotique parfaite pour se détendre entre sable blanc et eau turquoise.
+                </p>
+            </div>
+            <div class="carte-sejour">
+                <h3>La Havane</h3>
+                <p class="tag">Cuba</p>
+                <p class="description">Une immersion unique dans une culture colorée et une ambiance vintage.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Punta Cana</h3>
+                <p class="tag">République Dominicaine</p>
+                <p class="description">Un spot parfait pour des vacances plage en mode détente et tout inclus.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Nassau</h3>
+                <p class="tag">Bahamas</p>
+                <p class="description">Un cadre idyllique entre eaux cristallines, luxe et tranquillité.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Samana</h3>
+                <p class="tag">République Dominicaine</p>
+                <p class="description">Une péninsule sauvage entre plages paradisiaques, cascades et nature préservée.
+                </p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Exuma</h3>
+                <p class="tag">Bahamas</p>
+                <p class="description">Des îles aux eaux cristallines et bancs de sable dignes d'une carte postale.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Le Cap</h3>
+                <p class="tag">Afrique du Sud</p>
+                <p class="description">Une destination spectaculaire entre plages, montagnes et paysages grandioses.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                    PAGE FÉVRIER                             -->
+    <!-- ============================================================ -->
+    <div id="page-mois-fevrier" class="page">
+        <div class="titre-page">
+            <p class="petit-texte">Où partir en</p>
+            <h1>❄️ Février</h1>
+            <span class="btn-contour" onclick="showPage('inspiration')"
+                style="cursor:pointer; display:inline-block; margin-top:20px;">← Retour</span>
+        </div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Rio de Janeiro</h3>
+                <p class="tag">Brésil</p>
+                <p class="description">Une destination festive entre plages mythiques et ambiance du carnaval.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Montego Bay</h3>
+                <p class="tag">Jamaïque</p>
+                <p class="description">Un mélange parfait de plages, musique reggae et détente.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Negril</h3>
+                <p class="tag">Jamaïque</p>
+                <p class="description">Une destination paisible connue pour ses couchers de soleil incroyables.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                    PAGE MARS                                -->
+    <!-- ============================================================ -->
+    <div id="page-mois-mars" class="page">
+        <div class="titre-page">
+            <p class="petit-texte">Où partir en</p>
+            <h1>🌸 Mars</h1>
+            <span class="btn-contour" onclick="showPage('inspiration')"
+                style="cursor:pointer; display:inline-block; margin-top:20px;">← Retour</span>
+        </div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Dubaï</h3>
+                <p class="tag">Émirats</p>
+                <p class="description">Une ville spectaculaire entre luxe, désert et modernité.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Abu Dhabi</h3>
+                <p class="tag">Émirats</p>
+                <p class="description">Une capitale élégante mêlant culture, architecture et calme.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Mascate</h3>
+                <p class="tag">Oman</p>
+                <p class="description">Une destination authentique entre mer, désert et montagnes.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Doha</h3>
+                <p class="tag">Qatar</p>
+                <p class="description">Une ville moderne où se rencontrent tradition et innovation.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                    PAGE AVRIL                               -->
+    <!-- ============================================================ -->
+    <div id="page-mois-avril" class="page">
+        <div class="titre-page">
+            <p class="petit-texte">Où partir en</p>
+            <h1>🌸 Avril</h1>
+            <span class="btn-contour" onclick="showPage('inspiration')"
+                style="cursor:pointer; display:inline-block; margin-top:20px;">← Retour</span>
+        </div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Tokyo</h3>
+                <p class="tag">Japon</p>
+                <p class="description">Une métropole fascinante entre modernité, culture et gastronomie.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Kyoto</h3>
+                <p class="tag">Japon</p>
+                <p class="description">Une immersion dans le Japon traditionnel entre temples et nature.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Osaka</h3>
+                <p class="tag">Japon</p>
+                <p class="description">Une ville dynamique réputée pour sa street food et son ambiance animée.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Hanoï</h3>
+                <p class="tag">Vietnam</p>
+                <p class="description">Une capitale authentique entre culture, histoire et cuisine locale.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Ha Long</h3>
+                <p class="tag">Vietnam</p>
+                <p class="description">Un paysage spectaculaire de baie et de falaises à découvrir en croisière.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Hội An</h3>
+                <p class="tag">Vietnam</p>
+                <p class="description">Une ville pleine de charme entre lanternes colorées et ruelles historiques.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                    PAGE MAI                                 -->
+    <!-- ============================================================ -->
+    <div id="page-mois-mai" class="page">
+        <div class="titre-page">
+            <p class="petit-texte">Où partir en</p>
+            <h1>🌸 Mai</h1>
+            <span class="btn-contour" onclick="showPage('inspiration')"
+                style="cursor:pointer; display:inline-block; margin-top:20px;">← Retour</span>
+        </div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Lisbonne</h3>
+                <p class="tag">Portugal</p>
+                <p class="description">Une ville ensoleillée au charme authentique et à la gastronomie réputée.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Porto</h3>
+                <p class="tag">Portugal</p>
+                <p class="description">Une destination pleine de caractère entre vin, architecture et fleuve.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Madrid</h3>
+                <p class="tag">Espagne</p>
+                <p class="description">Une capitale vivante entre culture, musées et ambiance locale.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Barcelone</h3>
+                <p class="tag">Espagne</p>
+                <p class="description">Un mélange parfait entre plage, culture et architecture unique.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Rome</h3>
+                <p class="tag">Italie</p>
+                <p class="description">Un véritable voyage dans le temps au cœur de l'histoire antique.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                    PAGE JUIN                                -->
+    <!-- ============================================================ -->
+    <div id="page-mois-juin" class="page">
+        <div class="titre-page">
+            <p class="petit-texte">Où partir en</p>
+            <h1>☀️ Juin</h1>
+            <span class="btn-contour" onclick="showPage('inspiration')"
+                style="cursor:pointer; display:inline-block; margin-top:20px;">← Retour</span>
+        </div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Paris</h3>
+                <p class="tag">France</p>
+                <p class="description">Une destination iconique entre culture, romantisme et musées.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Lyon</h3>
+                <p class="tag">France</p>
+                <p class="description">Une ville idéale pour les amateurs de gastronomie et d'histoire.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Venise</h3>
+                <p class="tag">Italie</p>
+                <p class="description">Une ville unique au monde avec ses canaux et son ambiance romantique.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Milan</h3>
+                <p class="tag">Italie</p>
+                <p class="description">Une capitale moderne entre mode, design et shopping.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Athènes</h3>
+                <p class="tag">Grèce</p>
+                <p class="description">Un mélange fascinant d'histoire antique et de vie urbaine.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                    PAGE JUILLET                             -->
+    <!-- ============================================================ -->
+    <div id="page-mois-juillet" class="page">
+        <div class="titre-page">
+            <p class="petit-texte">Où partir en</p>
+            <h1>☀️ Juillet</h1>
+            <span class="btn-contour" onclick="showPage('inspiration')"
+                style="cursor:pointer; display:inline-block; margin-top:20px;">← Retour</span>
+        </div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Nice</h3>
+                <p class="tag">France</p>
+                <p class="description">Une destination ensoleillée idéale pour profiter de la mer et de la Côte d'Azur.
+                </p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Ibiza</h3>
+                <p class="tag">Espagne</p>
+                <p class="description">Une île festive connue pour ses plages et sa vie nocturne.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Mykonos</h3>
+                <p class="tag">Grèce</p>
+                <p class="description">Une destination chic entre fêtes, plages et paysages typiques.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Santorin</h3>
+                <p class="tag">Grèce</p>
+                <p class="description">Une île spectaculaire célèbre pour ses couchers de soleil et ses maisons
+                    blanches.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                    PAGE AOÛT                                -->
+    <!-- ============================================================ -->
+    <div id="page-mois-aout" class="page">
+        <div class="titre-page">
+            <p class="petit-texte">Où partir en</p>
+            <h1>☀️ Août</h1>
+            <span class="btn-contour" onclick="showPage('inspiration')"
+                style="cursor:pointer; display:inline-block; margin-top:20px;">← Retour</span>
+        </div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Montréal</h3>
+                <p class="tag">Canada</p>
+                <p class="description">Une ville dynamique entre festivals, culture et ambiance estivale.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Vancouver</h3>
+                <p class="tag">Canada</p>
+                <p class="description">Une destination parfaite entre nature, montagnes et océan.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Medellín</h3>
+                <p class="tag">Colombie</p>
+                <p class="description">Une ville moderne au climat agréable et à l'ambiance locale.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Carthagène</h3>
+                <p class="tag">Colombie</p>
+                <p class="description">Une ville colorée entre histoire, plage et culture caribéenne.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                    PAGE SEPTEMBRE                           -->
+    <!-- ============================================================ -->
+    <div id="page-mois-septembre" class="page">
+        <div class="titre-page">
+            <p class="petit-texte">Où partir en</p>
+            <h1>🍂 Septembre</h1>
+            <span class="btn-contour" onclick="showPage('inspiration')"
+                style="cursor:pointer; display:inline-block; margin-top:20px;">← Retour</span>
+        </div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>New York</h3>
+                <p class="tag">États-Unis</p>
+                <p class="description">Une ville mythique entre gratte-ciels, culture et énergie unique.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Las Vegas</h3>
+                <p class="tag">États-Unis</p>
+                <p class="description">Une destination hors norme entre casinos, spectacles et fête.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Miami</h3>
+                <p class="tag">États-Unis</p>
+                <p class="description">Une ambiance tropicale entre plages, fête et lifestyle.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Marrakech</h3>
+                <p class="tag">Maroc</p>
+                <p class="description">Une immersion dépaysante entre souks, culture et soleil.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Chefchaouen</h3>
+                <p class="tag">Maroc</p>
+                <p class="description">Une ville paisible aux ruelles bleues au charme unique.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Alger</h3>
+                <p class="tag">Algérie</p>
+                <p class="description">Une capitale méditerranéenne entre histoire, mer et architecture blanche.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                    PAGE OCTOBRE                             -->
+    <!-- ============================================================ -->
+    <div id="page-mois-octobre" class="page">
+        <div class="titre-page">
+            <p class="petit-texte">Où partir en</p>
+            <h1>🍂 Octobre</h1>
+            <span class="btn-contour" onclick="showPage('inspiration')"
+                style="cursor:pointer; display:inline-block; margin-top:20px;">← Retour</span>
+        </div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Pétra</h3>
+                <p class="tag">Jordanie</p>
+                <p class="description">Un site historique impressionnant creusé dans la roche.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Le Caire</h3>
+                <p class="tag">Égypte</p>
+                <p class="description">Une ville fascinante aux portes des pyramides et de l'histoire antique.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Louxor</h3>
+                <p class="tag">Égypte</p>
+                <p class="description">Un véritable musée à ciel ouvert au cœur de l'Égypte ancienne.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Ghardaïa</h3>
+                <p class="tag">Algérie</p>
+                <p class="description">Une ville saharienne unique entre architecture traditionnelle et désert.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Allée des Baobabs</h3>
+                <p class="tag">Madagascar</p>
+                <p class="description">Une route mythique bordée d'arbres majestueux au coucher du soleil.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                    PAGE NOVEMBRE                            -->
+    <!-- ============================================================ -->
+    <div id="page-mois-novembre" class="page">
+        <div class="titre-page">
+            <p class="petit-texte">Où partir en</p>
+            <h1>🍂 Novembre</h1>
+            <span class="btn-contour" onclick="showPage('inspiration')"
+                style="cursor:pointer; display:inline-block; margin-top:20px;">← Retour</span>
+        </div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Buenos Aires</h3>
+                <p class="tag">Argentine</p>
+                <p class="description">Une capitale vibrante entre culture, danse et gastronomie.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Patagonie</h3>
+                <p class="tag">Argentine</p>
+                <p class="description">Une région sauvage idéale pour les amoureux de grands espaces.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Santiago</h3>
+                <p class="tag">Chili</p>
+                <p class="description">Une ville moderne entourée de montagnes et de nature.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Cusco</h3>
+                <p class="tag">Pérou</p>
+                <p class="description">Une ville andine pleine d'histoire, porte d'entrée du Machu Picchu.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Île de Pâques</h3>
+                <p class="tag">Chili</p>
+                <p class="description">Une île mystérieuse célèbre pour ses statues géantes face à l'océan.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                    PAGE DÉCEMBRE                            -->
+    <!-- ============================================================ -->
+    <div id="page-mois-decembre" class="page">
+        <div class="titre-page">
+            <p class="petit-texte">Où partir en</p>
+            <h1>❄️ Décembre</h1>
+            <span class="btn-contour" onclick="showPage('inspiration')"
+                style="cursor:pointer; display:inline-block; margin-top:20px;">← Retour</span>
+        </div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Tulum</h3>
+                <p class="tag">Mexique</p>
+                <p class="description">Une destination tendance entre plages, nature et ambiance bohème.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Cancún</h3>
+                <p class="tag">Mexique</p>
+                <p class="description">Un classique pour profiter du soleil, des plages et des eaux turquoise.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Fort-de-France</h3>
+                <p class="tag">Martinique</p>
+                <p class="description">Une destination tropicale entre culture créole et plages.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Sainte-Anne</h3>
+                <p class="tag">Martinique</p>
+                <p class="description">Un lieu parfait pour se détendre sur de magnifiques plages.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Pointe-à-Pitre</h3>
+                <p class="tag">Guadeloupe</p>
+                <p class="description">Une ville vivante entre culture et ambiance caribéenne.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                    PAGE PLAGE & SOLEIL                      -->
+    <!-- ============================================================ -->
+    <div id="page-envie-plage" class="page">
+        <div class="titre-page">
+            <p class="petit-texte">Partir pour</p>
+            <h1>🏖️ Plage & Soleil</h1>
+            <span class="btn-contour" onclick="showPage('inspiration')"
+                style="cursor:pointer; display:inline-block; margin-top:20px;">← Retour</span>
+        </div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Nice</h3>
+                <p class="tag">France</p>
+                <p class="description">Promenade sur la Promenade des Anglais, sable chaud et vue sur la mer azur.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Ibiza</h3>
+                <p class="tag">Espagne</p>
+                <p class="description">Plages animées et couchers de soleil flamboyants.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Santorin</h3>
+                <p class="tag">Grèce</p>
+                <p class="description">Maisons blanches, caldeira et eaux turquoise à perte de vue.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Phuket</h3>
+                <p class="tag">Thaïlande</p>
+                <p class="description">Baies secrètes, palmiers et eau cristalline.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Cancún</h3>
+                <p class="tag">Mexique</p>
+                <p class="description">Plages de rêve et lagons limpides.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Zanzibar</h3>
+                <p class="tag">Tanzanie</p>
+                <p class="description">Sable blanc, cocotiers et lagon turquoise.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Le Cap</h3>
+                <p class="tag">Afrique du Sud</p>
+                <p class="description">Plages sauvages et paysages spectaculaires entre mer et montagnes.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Samana</h3>
+                <p class="tag">République Dominicaine</p>
+                <p class="description">Plages préservées et nature luxuriante loin du tourisme de masse.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Exuma</h3>
+                <p class="tag">Bahamas</p>
+                <p class="description">Eaux turquoise et bancs de sable parmi les plus beaux du monde.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                    PAGE AVENTURE & NATURE                   -->
+    <!-- ============================================================ -->
+    <div id="page-envie-aventure" class="page">
+        <div class="titre-page">
+            <p class="petit-texte">Partir pour</p>
+            <h1>🏔️ Aventure & Nature</h1>
+            <span class="btn-contour" onclick="showPage('inspiration')"
+                style="cursor:pointer; display:inline-block; margin-top:20px;">← Retour</span>
+        </div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Machu Picchu</h3>
+                <p class="tag">Pérou</p>
+                <p class="description">Ruines mystiques perchées entre montagnes et nuages.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Patagonie</h3>
+                <p class="tag">Argentine</p>
+                <p class="description">Glaciers immenses, pics vertigineux et lacs cristallins.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Serengeti</h3>
+                <p class="tag">Tanzanie</p>
+                <p class="description">Savane dorée et troupeaux d'animaux majestueux.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Île de Pâques</h3>
+                <p class="tag">Chili</p>
+                <p class="description">Nature sauvage et mystères archéologiques isolés au milieu du Pacifique.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Allée des Baobabs</h3>
+                <p class="tag">Madagascar</p>
+                <p class="description">Paysage unique et ambiance hors du temps au coucher du soleil.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                    PAGE CULTURE & HISTOIRE                  -->
+    <!-- ============================================================ -->
+    <div id="page-envie-culture" class="page">
+        <div class="titre-page">
+            <p class="petit-texte">Partir pour</p>
+            <h1>🏛️ Culture & Histoire</h1>
+            <span class="btn-contour" onclick="showPage('inspiration')"
+                style="cursor:pointer; display:inline-block; margin-top:20px;">← Retour</span>
+        </div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Rome</h3>
+                <p class="tag">Italie</p>
+                <p class="description">Ruines antiques, fontaines et histoire à chaque coin de rue.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Athènes</h3>
+                <p class="tag">Grèce</p>
+                <p class="description">Parthénon et temples anciens sur fond de ciel bleu.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Le Caire</h3>
+                <p class="tag">Égypte</p>
+                <p class="description">Pyramides mythiques et mystère des pharaons.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Pétra</h3>
+                <p class="tag">Jordanie</p>
+                <p class="description">Trésor caché dans la roche rose, spectacle inoubliable.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Kyoto</h3>
+                <p class="tag">Japon</p>
+                <p class="description">Temples paisibles et jardins japonais millénaires.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Cusco</h3>
+                <p class="tag">Pérou</p>
+                <p class="description">Ville andine au riche passé inca et porte d'entrée du Machu Picchu.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                    PAGE GASTRONOMIE                         -->
+    <!-- ============================================================ -->
+    <div id="page-envie-gastro" class="page">
+        <div class="titre-page">
+            <p class="petit-texte">Partir pour</p>
+            <h1>🍜 Gastronomie</h1>
+            <span class="btn-contour" onclick="showPage('inspiration')"
+                style="cursor:pointer; display:inline-block; margin-top:20px;">← Retour</span>
+        </div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Lyon</h3>
+                <p class="tag">France</p>
+                <p class="description">Tables gourmandes et spécialités savoureuses à chaque bouchée.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Tokyo</h3>
+                <p class="tag">Japon</p>
+                <p class="description">Sushi frais, marchés colorés et saveurs uniques.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Bangkok</h3>
+                <p class="tag">Thaïlande</p>
+                <p class="description">Street food parfumée et plats épicés irrésistibles.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Marrakech</h3>
+                <p class="tag">Maroc</p>
+                <p class="description">Souks, épices et tajines traditionnels à découvrir.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Lisbonne</h3>
+                <p class="tag">Portugal</p>
+                <p class="description">Pasteis de nata, vin et ruelles pittoresques.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                    PAGE DÉTENTE & BIEN-ÊTRE                 -->
+    <!-- ============================================================ -->
+    <div id="page-envie-detente" class="page">
+        <div class="titre-page">
+            <p class="petit-texte">Partir pour</p>
+            <h1>💆 Détente & Bien-être</h1>
+            <span class="btn-contour" onclick="showPage('inspiration')"
+                style="cursor:pointer; display:inline-block; margin-top:20px;">← Retour</span>
+        </div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Ubud</h3>
+                <p class="tag">Bali</p>
+                <p class="description">Rizières en terrasses et ambiance zen au coeur de l'île.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Santorin</h3>
+                <p class="tag">Grèce</p>
+                <p class="description">Terrasses surplombant la mer pour un moment de pure détente.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Tulum</h3>
+                <p class="tag">Mexique</p>
+                <p class="description">Plages calmes et atmosphère bohème apaisante.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Zanzibar</h3>
+                <p class="tag">Tanzanie</p>
+                <p class="description">Lagon turquoise, sable fin et sérénité absolue.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Salalah</h3>
+                <p class="tag">Oman</p>
+                <p class="description">Palmeraies verdoyantes et havre de paix tropical.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                    PAGE VIE NOCTURNE                        -->
+    <!-- ============================================================ -->
+    <div id="page-envie-nuit" class="page">
+        <div class="titre-page">
+            <p class="petit-texte">Partir pour</p>
+            <h1>🌃 Vie nocturne</h1>
+            <span class="btn-contour" onclick="showPage('inspiration')"
+                style="cursor:pointer; display:inline-block; margin-top:20px;">← Retour</span>
+        </div>
+        <div class="grille-3">
+            <div class="carte-sejour">
+                <h3>Ibiza</h3>
+                <p class="tag">Espagne</p>
+                <p class="description">Clubs légendaires et nuits illuminées sur la plage.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Mykonos</h3>
+                <p class="tag">Grèce</p>
+                <p class="description">Soirées animées et coucher de soleil glamour.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Las Vegas</h3>
+                <p class="tag">États-Unis</p>
+                <p class="description">Casinos étincelants et spectacles incroyables.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Miami</h3>
+                <p class="tag">États-Unis</p>
+                <p class="description">Plages festives et bars animés toute la nuit.</p>
+            </div>
+            <div class="carte-sejour">
+                <h3>Rio de Janeiro</h3>
+                <p class="tag">Brésil</p>
+                <p class="description">Samba, carnaval et nuits électrisantes.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+    </div>
+
+    <div id="page-contact" class="page">
+
+        <div class="titre-page">
+            <p class="petit-texte">Nous écrire</p>
+            <h1>Contact</h1>
+            <p class="sous-titre">Notre équipe vous répond dans les plus brefs délais</p>
+        </div>
+
+        <div style="max-width: 600px; margin: 0 auto 100px auto; padding: 0 40px;">
+
+            <div
+                style="border-top: 1px solid #a8c0d6; padding: 24px 0; display: flex; justify-content: space-between; align-items: baseline;">
+                <span
+                    style="font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #5b7fa6;">Email</span>
+                <span style="font-size: 16px; font-style: italic;">contact@horizons-voyage.fr</span>
+            </div>
+
+            <div
+                style="border-top: 1px solid #a8c0d6; padding: 24px 0; display: flex; justify-content: space-between; align-items: baseline;">
+                <span
+                    style="font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #5b7fa6;">Téléphone</span>
+                <span style="font-size: 16px; font-style: italic;">+33 1 23 45 67 89</span>
+            </div>
+
+            <div
+                style="border-top: 1px solid #a8c0d6; padding: 24px 0; display: flex; justify-content: space-between; align-items: baseline;">
+                <span
+                    style="font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #5b7fa6;">Adresse</span>
+                <span style="font-size: 16px; font-style: italic;">12 rue du Voyage, 75008 Paris</span>
+            </div>
+
+            <div
+                style="border-top: 1px solid #a8c0d6; padding: 24px 0; display: flex; justify-content: space-between; align-items: baseline;">
+                <span
+                    style="font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #5b7fa6;">Instagram</span>
+                <span style="font-size: 16px; font-style: italic;">@horizons.voyage</span>
+            </div>
+
+            <div
+                style="border-top: 1px solid #a8c0d6; padding: 24px 0; display: flex; justify-content: space-between; align-items: baseline;">
+                <span
+                    style="font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #5b7fa6;">Facebook</span>
+                <span style="font-size: 16px; font-style: italic;">Horizons Voyage</span>
+            </div>
+
+            <div
+                style="border-top: 1px solid #a8c0d6; border-bottom: 1px solid #a8c0d6; padding: 24px 0; display: flex; justify-content: space-between; align-items: baseline;">
+                <span
+                    style="font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #5b7fa6;">Horaires</span>
+                <span style="font-size: 16px; font-style: italic;">Lun – Ven, 9h – 18h</span>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            <p>© 2026 Horizons</p>
+            <p>Voyager autrement</p>
+        </div>
+
+    </div>
+
+    <!-- ============================================================ -->
+    <!--                      JAVASCRIPT                             -->
+    <!-- ============================================================ -->
+    <script>
+
+        /* --- Afficher une page et cacher les autres --- */
+        function showPage(nom) {
+            var pages = document.querySelectorAll('.page');
+            for (var i = 0; i < pages.length; i++) {
+                pages[i].style.display = 'none';
+            }
+            document.getElementById('page-' + nom).style.display = 'block';
+            window.scrollTo(0, 0);
+        }
+
+        /* --- Afficher un onglet dans Inspiration --- */
+        function showTab(nom, bouton) {
+            document.getElementById('tab-mois').style.display = 'none';
+            document.getElementById('tab-envies').style.display = 'none';
+            document.getElementById('tab-' + nom).style.display = 'block';
+            var onglets = document.querySelectorAll('.onglet');
+            for (var i = 0; i < onglets.length; i++) {
+                onglets[i].classList.remove('actif');
+            }
+            bouton.classList.add('actif');
+        }
+
+
+        /* --- Popup ville --- */
+        function ouvrirPopup(el) {
+            var ville = el.dataset.ville;
+            var pays = el.dataset.pays;
+            var desc = el.dataset.desc;
+            var img = el.querySelector('img');
+            document.getElementById('popup-ville').textContent = ville;
+            document.getElementById('popup-pays').textContent = pays;
+            document.getElementById('popup-desc').textContent = desc;
+            if (img) {
+                document.getElementById('popup-inner').style.backgroundImage = 'url(' + img.src + ')';
+            }
+            document.getElementById('popup-overlay').classList.add('actif');
+        }
+
+        function fermerPopup() {
+            document.getElementById('popup-overlay').classList.remove('actif');
+        }
+
+        /* Fermer avec Echap */
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') fermerPopup();
+        });
+
+        /* --- Au chargement, on affiche la page accueil --- */
+        showPage('home');
+
+    </script>
+
+
+    <!-- ============================================================ -->
+    <!--                        POPUP VILLE                          -->
+    <!-- ============================================================ -->
+    <div id="popup-overlay" class="popup-overlay" onclick="fermerPopup()">
+        <div class="popup" id="popup-inner" onclick="event.stopPropagation()">
+            <div class="popup-contenu">
+                <button class="popup-fermer" onclick="fermerPopup()">✕</button>
+                <p class="popup-pays" id="popup-pays"></p>
+                <h3 id="popup-ville"></h3>
+                <p id="popup-desc"></p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ============================================================ -->
+    <!--                     ASSISTANT IA FLOTTANT                   -->
+    <!-- ============================================================ -->
+
+    <!-- Bouton flottant -->
+    <div id="chat-bouton" onclick="toggleChat()"
+        style="position:fixed; bottom:30px; right:30px; width:55px; height:55px; background:#5b7fa6; border-radius:50%; cursor:pointer; display:flex; align-items:center; justify-content:center; z-index:999;">
+        <span style="color:white; font-size:22px;">✈</span>
+    </div>
+
+    <!-- Fenêtre de chat -->
+    <div id="chat-fenetre"
+        style="display:none; position:fixed; bottom:100px; right:30px; width:320px; background:white; border:1px solid #a8c0d6; z-index:999;">
+
+        <!-- Header -->
+        <div
+            style="background:#5b7fa6; padding:14px 18px; display:flex; justify-content:space-between; align-items:center;">
+            <span style="color:white; font-size:12px; letter-spacing:2px; text-transform:uppercase;">Assistant
+                Horizons</span>
+            <span onclick="toggleChat()" style="color:white; cursor:pointer; font-size:16px;">✕</span>
+        </div>
+
+        <!-- Messages -->
+        <div id="chat-messages"
+            style="height:280px; overflow-y:auto; padding:16px; display:flex; flex-direction:column; gap:10px;">
+            <div style="background:#f5f0e8; padding:10px 14px; font-size:13px; line-height:1.6; max-width:85%;">
+                Bonjour ! Je suis votre assistant de voyage. Posez-moi vos questions sur nos destinations 😊
+            </div>
+        </div>
+
+        <!-- Input -->
+        <div style="border-top:1px solid #a8c0d6; padding:10px; display:flex; gap:8px;">
+            <input id="chat-input" type="text" placeholder="Votre question..."
+                onkeypress="if(event.key==='Enter') envoyerMessage()"
+                style="flex:1; padding:8px 12px; border:1px solid #a8c0d6; font-family:'Times New Roman',serif; font-size:13px;">
+            <button onclick="envoyerMessage()"
+                style="background:#5b7fa6; color:white; border:none; padding:8px 14px; cursor:pointer; font-size:13px;">→</button>
+        </div>
+    </div>
+
+    <script>
+        function toggleChat() {
+            var f = document.getElementById('chat-fenetre');
+            f.style.display = f.style.display === 'none' ? 'block' : 'none';
+        }
+
+        function envoyerMessage() {
+            var input = document.getElementById('chat-input');
+            var msg = input.value.trim();
+            if (!msg) return;
+
+            var messages = document.getElementById('chat-messages');
+
+            /* Message utilisateur */
+            var divUser = document.createElement('div');
+            divUser.style.cssText = 'background:#5b7fa6; color:white; padding:10px 14px; font-size:13px; line-height:1.6; max-width:85%; align-self:flex-end;';
+            divUser.textContent = msg;
+            messages.appendChild(divUser);
+
+            /* Réponse IA - pour l'instant placeholder */
+            var divIA = document.createElement('div');
+            divIA.style.cssText = 'background:#f5f0e8; padding:10px 14px; font-size:13px; line-height:1.6; max-width:85%;';
+            fetch('http://127.0.0.1:5000/chat', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ message: msg })
+            })
+                .then(r => r.json())
+                .then(data => {
+                    divIA.textContent = data.reponse;
+                    messages.scrollTop = messages.scrollHeight;
+                });
+            messages.appendChild(divIA);
+
+            input.value = '';
+            messages.scrollTop = messages.scrollHeight;
+        }
+    </script>
+
+</body>
+
+</html <!--============================================================-->
+<!--                       PAGE CONTACT                          -->
+<!-- ============================================================ -->
+<div id="page-contact" class="page">
+
+    <div class="titre-page">
+        <p class="petit-texte">Nous écrire</p>
+        <h1>Contact</h1>
+        <p class="sous-titre">Notre équipe vous répond dans les plus brefs délais</p>
+    </div>
+
+    <div class="grille-3" style="margin-bottom: 80px;">
+
+        <div class="carte-sejour">
+            <p class="tag">Email</p>
+            <h3>contact@horizons-voyage.fr</h3>
+            <p class="description">Pour toute demande d'information sur nos destinations et nos bons plans.</p>
+        </div>
+
+        <div class="carte-sejour">
+            <p class="tag">Téléphone</p>
+            <h3>+33 1 23 45 67 89</h3>
+            <p class="description">Du lundi au vendredi, de 9h à 18h. Nous sommes disponibles pour vous conseiller.</p>
+        </div>
+
+        <div class="carte-sejour">
+            <p class="tag">Adresse</p>
+            <h3>12 rue du Voyage, Paris</h3>
+            <p class="description">75008 Paris, France. Venez nous rendre visite sur rendez-vous.</p>
+        </div>
+
+        <div class="carte-sejour">
+            <p class="tag">Instagram</p>
+            <h3>@horizons.voyage</h3>
+            <p class="description">Suivez-nous pour découvrir nos destinations en images et nos offres exclusives.</p>
+        </div>
+
+        <div class="carte-sejour">
+            <p class="tag">Facebook</p>
+            <h3>Horizons Voyage</h3>
+            <p class="description">Rejoignez notre communauté de voyageurs et partagez vos expériences.</p>
+        </div>
+
+        <div class="carte-sejour">
+            <p class="tag">Horaires</p>
+            <h3>Lun – Ven, 9h – 18h</h3>
+            <p class="description">Fermé les week-ends et jours fériés. Réponse email sous 24h.</p>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>© 2026 Horizons</p>
+        <p>Voyager autrement</p>
+    </div>
+
+</div>
+
+<!-- ============================================================ -->
+<!--                      JAVASCRIPT                             -->
+<!-- ============================================================ -->
+<script>
+
+    /* --- Afficher une page et cacher les autres --- */
+    function showPage(nom) {
+        var pages = document.querySelectorAll('.page');
+        for (var i = 0; i < pages.length; i++) {
+            pages[i].style.display = 'none';
+        }
+        document.getElementById('page-' + nom).style.display = 'block';
+        window.scrollTo(0, 0);
+    }
+
+    /* --- Afficher un onglet dans Inspiration --- */
+    function showTab(nom, bouton) {
+        document.getElementById('tab-mois').style.display = 'none';
+        document.getElementById('tab-envies').style.display = 'none';
+        document.getElementById('tab-' + nom).style.display = 'block';
+        var onglets = document.querySelectorAll('.onglet');
+        for (var i = 0; i < onglets.length; i++) {
+            onglets[i].classList.remove('actif');
+        }
+        bouton.classList.add('actif');
+    }
+
+
+    /* --- Popup ville --- */
+    function ouvrirPopup(el) {
+        var ville = el.dataset.ville;
+        var pays = el.dataset.pays;
+        var desc = el.dataset.desc;
+        var img = el.querySelector('img');
+        document.getElementById('popup-ville').textContent = ville;
+        document.getElementById('popup-pays').textContent = pays;
+        document.getElementById('popup-desc').textContent = desc;
+        if (img) {
+            document.getElementById('popup-inner').style.backgroundImage = 'url(' + img.src + ')';
+        }
+        document.getElementById('popup-overlay').classList.add('actif');
+    }
+
+    function fermerPopup() {
+        document.getElementById('popup-overlay').classList.remove('actif');
+    }
+
+    /* Fermer avec Echap */
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') fermerPopup();
+    });
+
+    /* --- Au chargement, on affiche la page accueil --- */
+    showPage('home');
+
+</script>
+
+
+<!-- ============================================================ -->
+<!--                        POPUP VILLE                          -->
+<!-- ============================================================ -->
+<div id="popup-overlay" class="popup-overlay" onclick="fermerPopup()">
+    <div class="popup" id="popup-inner" onclick="event.stopPropagation()">
+        <div class="popup-contenu">
+            <button class="popup-fermer" onclick="fermerPopup()">✕</button>
+            <p class="popup-pays" id="popup-pays"></p>
+            <h3 id="popup-ville"></h3>
+            <p id="popup-desc"></p>
+        </div>
+    </div>
+</div>
+
+
+<!-- ============================================================ -->
+<!--                     ASSISTANT IA FLOTTANT                   -->
+<!-- ============================================================ -->
+
+<!-- Bouton flottant -->
+<div id="chat-bouton" onclick="toggleChat()"
+    style="position:fixed; bottom:30px; right:30px; width:55px; height:55px; background:#5b7fa6; border-radius:50%; cursor:pointer; display:flex; align-items:center; justify-content:center; z-index:999;">
+    <span style="color:white; font-size:22px;">✈</span>
+</div>
+
+<!-- Fenêtre de chat -->
+<div id="chat-fenetre"
+    style="display:none; position:fixed; bottom:100px; right:30px; width:320px; background:white; border:1px solid #a8c0d6; z-index:999;">
+
+    <!-- Header -->
+    <div
+        style="background:#5b7fa6; padding:14px 18px; display:flex; justify-content:space-between; align-items:center;">
+        <span style="color:white; font-size:12px; letter-spacing:2px; text-transform:uppercase;">Assistant
+            Horizons</span>
+        <span onclick="toggleChat()" style="color:white; cursor:pointer; font-size:16px;">✕</span>
+    </div>
+
+    <!-- Messages -->
+    <div id="chat-messages"
+        style="height:280px; overflow-y:auto; padding:16px; display:flex; flex-direction:column; gap:10px;">
+        <div style="background:#f5f0e8; padding:10px 14px; font-size:13px; line-height:1.6; max-width:85%;">
+            Bonjour ! Je suis votre assistant de voyage. Posez-moi vos questions sur nos destinations 😊
+        </div>
+    </div>
+
+    <!-- Input -->
+    <div style="border-top:1px solid #a8c0d6; padding:10px; display:flex; gap:8px;">
+        <input id="chat-input" type="text" placeholder="Votre question..."
+            onkeypress="if(event.key==='Enter') envoyerMessage()"
+            style="flex:1; padding:8px 12px; border:1px solid #a8c0d6; font-family:'Times New Roman',serif; font-size:13px;">
+        <button onclick="envoyerMessage()"
+            style="background:#5b7fa6; color:white; border:none; padding:8px 14px; cursor:pointer; font-size:13px;">→</button>
+    </div>
+</div>
+
+<script>
+    function toggleChat() {
+        var f = document.getElementById('chat-fenetre');
+        f.style.display = f.style.display === 'none' ? 'block' : 'none';
+    }
+
+    function envoyerMessage() {
+        var input = document.getElementById('chat-input');
+        var msg = input.value.trim();
+        if (!msg) return;
+
+        var messages = document.getElementById('chat-messages');
+
+        // Message utilisateur
+        var divUser = document.createElement('div');
+        divUser.style.cssText = 'background:#5b7fa6; color:white; padding:10px 14px; font-size:13px; line-height:1.6; max-width:85%; align-self:flex-end;';
+        divUser.textContent = msg;
+        messages.appendChild(divUser);
+        input.value = '';
+        messages.scrollTop = messages.scrollHeight;
+
+        // Message "en train d'écrire..."
+        var divLoading = document.createElement('div');
+        divLoading.style.cssText = 'background:#f5f0e8; padding:10px 14px; font-size:13px; line-height:1.6; max-width:85%;';
+        divLoading.textContent = '...';
+        messages.appendChild(divLoading);
+
+        // Appel à Flask
+        fetch('http://127.0.0.1:5000/chat', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ message: msg })
+        })
+            .then(function (res) { return res.json(); })
+            .then(function (data) {
+                divLoading.textContent = data.reponse;
+                messages.scrollTop = messages.scrollHeight;
+            })
+            .catch(function () {
+                divLoading.textContent = "Erreur : vérifiez que Flask et Ollama sont bien lancés.";
+            });
+    }
+</script>
+
+</body>
+
+</html>
